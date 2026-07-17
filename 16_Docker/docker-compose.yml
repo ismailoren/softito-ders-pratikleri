@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  rfm-app:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+    environment:
+      - DATA_PATH=/app/data/retail.csv
+      - OUTPUT_PATH=/app/output

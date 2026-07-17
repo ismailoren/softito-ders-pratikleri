@@ -1,0 +1,38 @@
+# Data files
+*.csv
+*.xlsx
+*.parquet
+*.tar.gz
+*.gz
+*.zip
+
+# MNIST raw data
+06_Derin_Ogrenme_TEMEL/data/
+07_CNN_Goruntu_Isleme/data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Model files
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+
+# Logs
+*.log

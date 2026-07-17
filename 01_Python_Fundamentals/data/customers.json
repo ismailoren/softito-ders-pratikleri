@@ -1,0 +1,11 @@
+{
+  "date": "2026-07-16 21:13:10.731325",
+  "total_customers": 3,
+  "avg_spend": 15166.666666666666,
+  "top_customer": {
+    "id": "2",
+    "name": "Ayşe",
+    "city": "Ankara",
+    "spend": 22000
+  }
+}
