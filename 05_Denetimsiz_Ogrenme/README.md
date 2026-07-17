@@ -1,12 +1,10 @@
-# 05 - Denetimsiz Ogrenme
+# 05 - Denetimsiz Öğrenme
 
-Etiket verisi olmayan verilerden anlami cikarmak icin kullanilan kumeleme ve boyut indirgeme yontemleri. Musteri segmentasyonu, veri sikistirma ve boyut indirgemenin pratik ornegini goruyorsunuz.
+Kümleme ve boyut indirgeme algoritmaları.
 
-**Neden onemli:** Label'i olmayan verilerde kume yapisi bulmak, boyut indirgeyerek gorsellestirmek ML'de en sik yapilan islerden biridir.
-
-**Dosyalar:**
+**İçerik:**
 - `01_kumeleme.ipynb` — K-Means (Elbow + Silhouette), Hiyerarsik (dendrogram), DBSCAN, GMM
-- `02_boyut_indirgeme.ipynb` — PCA, t-SNE, LDA, karsilastirma ve yeniden olusturma hatasi
+- `02_boyut_indirgeme.ipynb` — PCA, t-SNE, LDA, karşılaştırma ve yeniden oluşturma hatası
 
-**Kutuphaneler:** scikit-learn, numpy, matplotlib, scipy
-**Veri setleri:** Musteri verisi (Mall Customer formati), Digits, Wine
+**Kütüphaneler:** scikit-learn, numpy, matplotlib, scipy
+**Veri setleri:** Müşteri verisi (Mall Customer), Digits, Wine

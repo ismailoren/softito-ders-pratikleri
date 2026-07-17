@@ -1,12 +1,10 @@
-# 04 - Dogrusal Olmayan Machine Learning
+# 04 - Doğrusal Olmayan ML
 
-Dogrusal modellerin sinirlarini goruyoruz: polinom regresyon, duzenlilestirme (Ridge/Lasso) ve dogrusal olmayan siniflandirma karar sinirlari.
+Polinom regresyon, düzenlileştirme ve doğrusal olmayan sınıflandırma.
 
-**Neden onemli:** Gercek dunya verileri genelde dogrusal degildir. Overfitting'i anlayip nasil onlecegimizi ogrenmek burada.
-
-**Dosyalar:**
+**İçerik:**
 - `01_polinom_regresyon.ipynb` — Polynomial Regression, Ridge/Lasso, learning curves (bias-variance tradeoff)
-- `02_karar_sinuslari.ipynb` — make_moons/circles ile dogrusal olmayan siniflandirma, karar siniri gorsellestirme
+- `02_karar_sinuslari.ipynb` — make_moons/circles ile karar sınırları görselleştirme
 
-**Kutuphaneler:** scikit-learn, numpy, matplotlib
+**Kütüphaneler:** scikit-learn, numpy, matplotlib
 **Veri setleri:** Auto MPG (UCI), make_moons, make_circles

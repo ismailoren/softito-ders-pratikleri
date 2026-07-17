@@ -1,12 +1,10 @@
 # 02 - Veri Bilimi ve EDA
 
-Her ML projesinin basinda gelen kestirsel veri analizi (EDA) icin gerekli temel arabirimler. Pandas ile veriyi alip isleme, gruplama, birlestirme islemlerini ogreniyorsunuz.
+Pandas ile veri analizi ve görselleştirme teknikleri.
 
-**Neden onemli:** Bir modeli dogru egitebilmek icin once veriyi tanimak gerekir. Eksik veri, aykiri degerler, dagilim bozukluklari burada tespit edilir.
+**İçerik:**
+- `01_pandas_veri_analizi.ipynb` — DataFrame, filtreleme, GroupBy, merge, pivot, eksik veri yönetimi
+- `02_gorsellestirme.ipynb` — Matplotlib, Seaborn, dağılım grafikleri, heatmap, pairplot
 
-**Dosyalar:**
-- `01_pandas_veri_analizi.ipynb` — DataFrame islemleri, filtreleme, GroupBy, merge, pivot, eksik veri yonetimi
-- `02_gorsellestirme.ipynb` — Matplotlib ve Seaborn ile gorsellestirme, dagilim grafikleri, heatmap, pairplot
-
-**Kutuphaneler:** pandas, matplotlib, seaborn
+**Kütüphaneler:** pandas, matplotlib, seaborn
 **Veri setleri:** Titanic (seaborn), Tips (seaborn), Iris (sklearn)

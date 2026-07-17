@@ -1,12 +1,10 @@
-# 07 - CNN ve Goruntu Isleme
+# 07 - CNN ve Görüntü İşleme
 
-Bilgisayarli gore temelleri ve evriimsel sinir aglari (CNN) ile goruntu siniflandirma. OpenCV ile goruntu isleme, transfer learning, Grad-CAM ile aciklanabilirlik.
+Evrişimli sinir ağları ve görüntü işleme temelleri.
 
-**Neden onemli:** Goruntu verileri uzerinde calisan her model icin gerekli temeller. Transfer learning, endustride gercek zamaninda kullanilan yontemdir.
-
-**Dosyalar:**
-- `01_goruntu_isleme_temelleri.ipynb` — OpenCV ile renk uzaylari, filtreleme, esikleme, morfolojik islemler, Haar Cascade yuz tespiti
+**İçerik:**
+- `01_goruntu_isleme_temelleri.ipynb` — OpenCV ile renk uzayları, filtreleme, eşikleme, morfolojik işlemler, Haar Cascade yüz tespiti
 - `02_cnn_siniflandirma.ipynb` — Custom CNN, ResNet18 transfer learning, Grad-CAM, model save/load
 
-**Kutuphaneler:** OpenCV, PyTorch, torchvision, matplotlib
-**Veri setleri:** CIFAR-10 (torchvision), sentetik goruntuler, Haar Cascade test gorselleri
+**Kütüphaneler:** OpenCV, PyTorch, torchvision, matplotlib
+**Veri setleri:** CIFAR-10 (torchvision), sentetik görüntüler, Haar Cascade test görselleri

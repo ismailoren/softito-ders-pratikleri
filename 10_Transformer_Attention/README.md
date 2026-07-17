@@ -1,11 +1,9 @@
-# 10 - Transformer ve Attention Mekanizmalari
+# 10 - Transformer ve Attention
 
-Gunumuzdeki tum buyuk modellerin (GPT, BERT, LLaMA) arkasindaki mekanizma olan self-attention ve Transformer. NumPy ile hesaplayip, PyTorch ile karsilastirarak derinlesiyoruz.
+Self-attention ve Transformer mimarisi.
 
-**Neden onemli:** Transformer mimarisi, modern yapay zekanin temel tasidir. Attention mekanizmasini anlamadan LLM veya Vision Transformer calismak mumkun degildir.
+**İçerik:**
+- `01_self_attention_transformer.ipynb` — Dot-product attention, scaled dot-product, self-attention (Q/K/V), multi-head attention, positional encoding, Transformer encoder, LSTM karşılaştırması
 
-**Dosyalar:**
-- `01_self_attention_transformer.ipynb` — Dot-product attention, scaled dot-product, self-attention (Q/K/V), multi-head attention, positional encoding, Transformer encoder, LSTM karsilastirmasi
-
-**Kutuphaneler:** PyTorch, NumPy, scikit-learn
+**Kütüphaneler:** PyTorch, NumPy, scikit-learn
 **Veri setleri:** 20 Newsgroups (sklearn), sentetik veriler
